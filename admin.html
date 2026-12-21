@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LIKE SHOP Admin — LIKE SHOP/admin</title>
+<meta name="description" content="LIKE SHOP — বাংলাদেশের সোশ্যাল মিডিয়া মার্কেটিং সার্ভিস। Facebook, Instagram, YouTube, TikTok সহ ১৮ প্ল্যাটফর্মে সার্ভিস, bKash/Nagad/Rocket/Upay পেমেন্ট।">
+<meta name="theme-color" content="#111111">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="LIKE SHOP Admin">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin.css?v=3">
+</head>
+<body>
+<div id="app"><p style="text-align:center;padding:60px 16px;font-family:sans-serif">LIKE SHOP লোড হচ্ছে…</p></div>
+<script src="/admin.js?v=3"></script>
+
+<!-- Hide Netlify injected badge (edge-injected iframe, not part of site) -->
+<style id="lw-hide-netlify-badge">
+#nl-badge-frame, iframe[id*="nl-badge"], iframe[src*="/.netlify/scripts/"], a[href*="netlify.com"][style*="fixed"]{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+</style>
+<script id="lw-hide-netlify-badge-js">
+(function(){
+  function hide(){
+    document.querySelectorAll('#nl-badge-frame, iframe[id*="nl-badge"], iframe[src*="/.netlify/scripts/"]').forEach(function(el){ el.style.setProperty('display','none','important'); el.remove(); });
+    document.querySelectorAll('a[href*="netlify.com"]').forEach(function(a){
+      var s = getComputedStyle(a);
+      if ((s.position==='fixed'||s.position==='absolute') && /netlify/i.test(a.textContent||'')) a.remove();
+    });
+  }
+  hide();
+  new MutationObserver(hide).observe(document.documentElement,{childList:true,subtree:true});
+  [500,1500,3000,6000].forEach(function(t){ setTimeout(hide,t); });
+})();
+</script>
+</body>
+</html>
